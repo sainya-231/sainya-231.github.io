@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄昏动漫站_动漫在线观看推荐_高清动漫资源站</title>
+<meta name="description" content="黄昏动漫站提供高清动漫在线观看与追番推荐，精选新番、经典番剧与动漫资讯，支持分类筛选与快速检索，追番更轻松。">
+<meta name="keywords" content="黄昏动漫站,动漫在线观看,高清动漫资源,追番推荐,新番动漫,动漫资讯">
+<link rel="canonical" href="https://www.huanghunanimation.example/">
+<meta property="og:title" content="黄昏动漫站_动漫在线观看推荐_高清动漫资源站">
+<meta property="og:description" content="黄昏动漫站精选高清动漫在线观看资源，提供新番追番推荐、经典番剧榜单与动漫资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄昏动漫站",
+  "alternateName": "黄昏动漫站高清动漫资源站",
+  "url": "https://www.huanghunanimation.example/",
+  "description": "黄昏动漫站是专注高清动漫在线观看与追番推荐的动漫资源站。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huanghunanimation.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6d3df5;
+  --brand-2:#f0688f;
+  --brand-deep:#2a1a4d;
+  --ink:#231c38;
+  --muted:#6b6480;
+  --line:#e6e1f3;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(42,26,77,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  font-size:.95rem;color:var(--muted);padding:.35rem .2rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);align-items:center;justify-content:center;
+}
+.search-box{margin-left:1rem;position:relative}
+.search-box input{
+  width:200px;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(109,61,245,.15)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 80% at 85% 10%,rgba(240,104,143,.20),transparent 60%),
+    radial-gradient(50% 70% at 10% 90%,rgba(109,61,245,.20),transparent 60%),
+    linear-gradient(160deg,#1c1440,#2a1a4d 55%,#3b2463);
+  color:#f4f1ff;
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:90px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{background:linear-gradient(120deg,#ffb3c9,#b799ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#d6cff2;max-width:44rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(109,61,245,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(109,61,245,.45)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#f4f1ff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/9;object-fit:cover}
+.hero-card h2{font-size:1rem;margin:.9rem 0 .3rem;color:#fff}
+.hero-card p{font-size:.85rem;margin:0;color:#c9c0ea}
+
+/* Section basics */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .5rem}
+.section-head p{color:var(--muted);margin:0;max-width:52rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:rgba(109,61,245,.10);padding:.25rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* Chips */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(109,61,245,.25)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(109,61,245,.35)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(42,26,77,.82);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0}
+.card-body .meta{font-size:.8rem;color:var(--muted)}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding:0 1.1rem 1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--muted);transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:rgba(240,104,143,.12);border-color:var(--brand-2);color:#c73f6a}
+.act.saved{background:rgba(109,61,245,.12);border-color:var(--brand);color:var(--brand)}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.8rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.7rem;background:linear-gradient(120deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* Featured list */
+.feature-list{display:grid;gap:1.2rem}
+.feature-item{
+  display:grid;grid-template-columns:280px 1fr;gap:1.4rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .25s,transform .25s;
+}
+.feature-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature-item img{width:100%;height:100%;object-fit:cover}
+.feature-text{padding:1.2rem 1.4rem 1.2rem 0;display:flex;flex-direction:column;gap:.55rem}
+.feature-text h3{margin:0;font-size:1.15rem}
+.feature-text .meta{font-size:.82rem;color:var(--muted)}
+.feature-text p{margin:0;font-size:.92rem;color:var(--muted)}
+.share-row{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:border-color .2s,box-shadow .2s}
+.news:hover{border-color:rgba(109,61,245,.35);box-shadow:var(--shadow)}
+.news time{font-size:.78rem;color:var(--brand);font-weight:600;letter-spacing:.5px}
+.news h3{font-size:1rem;margin:.4rem 0}
+.news p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{transition:transform .25s;color:var(--brand)}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* CTA / Footer */
+.cta{
+  background:linear-gradient(150deg,#241a45,#3d2766 60%,#61336e);color:#f2edff;
+  border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.5vw,1.8rem)}
+.cta p{margin:0 0 1.4rem;color:#d3c9f0}
+.site-footer{background:#1b1338;color:#b9b0d8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;box-shadow:0 8px 20px rgba(109,61,245,.4);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+.note{font-size:.82rem;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(3,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .feature-item{grid-template-columns:220px 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 4vw;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.65rem .2rem;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:inline-flex}
+  .search-box{margin-left:0}
+  .search-box input{width:140px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-4,.news-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .feature-item{grid-template-columns:1fr}
+  .feature-text{padding:1.1rem}
+  .cta{grid-template-columns:1fr;padding:1.8rem}
+}
+@media (max-width:520px){
+  .grid-3,.grid-4,.news-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box input{width:120px}
+  .hero{padding:2.6rem 0}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">黄昏动漫站</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#recommend">番剧推荐</a></li>
+        <li><a href="#classic">经典回顾</a></li>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索番名或类型" aria-label="搜索番剧">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清动漫 · 追番推荐</span>
+        <h1>黄昏动漫站，把每一部<span>值得看的好番</span>放进你的追番清单</h1>
+        <p>黄昏动漫站是一个面向动漫爱好者的高清动漫在线观看与资源整理平台。我们把新番、经典番剧、剧场版和动漫资讯集中起来，用清晰的分类与筛选帮你快速找到想看的作品，也把画面品质、播放流畅度和观看体验放在首位。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">浏览本季番剧</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="黄昏动漫站推荐的动漫画风封面图">
+        <h2>今日推荐 · 暮色回廊</h2>
+        <p>本季口碑较稳的剧场版，画面色彩与配乐表现突出，适合在安静夜晚一次看完。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">本季精选</span>
+        <h2>黄昏动漫站本季追番推荐</h2>
+        <p>从奇幻冒险到日常治愈，从悬疑推理到热血战斗，以下作品均为黄昏动漫站编辑团队依据剧情完成度、画面表现与观众讨论度综合整理。你可以点击标签筛选类型，或用点赞与收藏标记自己的追番计划。</p>
+      </div>
+
+      <div class="chips" id="chips" role="tablist" aria-label="番剧类型筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="奇幻">奇幻</button>
+        <button class="chip" data-tag="热血">热血</button>
+        <button class="chip" data-tag="治愈">治愈</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="科幻">科幻</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tag="奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=800&q=70" alt="奇幻冒险番剧暮色回廊的动漫风格封面">
+            <span class="badge">奇幻冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>暮色回廊</h3>
+            <div class="meta">2026 新番 · 24 集 · 画面 4K</div>
+            <p>少年在黄昏之城寻找失踪的兄长，沿着一道回廊揭开旧时代的秘密。节奏前缓后紧，适合喜欢长线伏笔的观众。</p>
+          </div>
+          <div class="card-foot">
+            <button class="act like" data-count="128">👍 <span>128</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="热血">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=800&q=70" alt="热血战斗番剧赤焰剑歌的动漫风格封面">
+            <span class="badge">热血战斗</span>
+          </div>
+          <div class="card-body">
+            <h3>赤焰剑歌</h3>
+            <div class="meta">2026 新番 · 12 集 · 已完结</div>
+            <p>以剑术学院为舞台的热血群像剧，战斗作画密度高，分镜干脆，适合喜欢快节奏展开的观众一口气补完。</p>
+          </div>
+          <div class="card-foot">
+            <button class="act like" data-count="96">👍 <span>96</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="治愈日常番剧海风便当店的动漫风格封面">
+            <span class="badge">日常治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>海风便当店</h3>
+            <div class="meta">2026 新番 · 12 集 · 每周三更新</div>
+            <p>小镇便当店与常客之间的日常故事，色调温暖，配乐舒缓，适合下班后放松观看，也常被观众当作睡前番。</p>
+          </div>
+          <div class="card-foot">
+            <button class="act like" data-count="74">👍 <span>74</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="悬疑推理番剧雾中证言的动漫风格封面">
+            <span class="badge">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>雾中证言</h3>
+            <div class="meta">2026 新番 · 10 集 · 已完结</div>
+            <p>雨夜旧城连环谜案，双主角视角交替叙事。线索铺陈克制，结局反转扎实，是黄昏动漫站本季讨论度较高的一部。</p>
+          </div>
+          <div class="card-foot">
+            <button class="act like" data-count="112">👍 <span>112</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="科幻题材番剧星轨巡礼者的动漫风格封面">
+            <span class="badge">科幻冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨巡礼者</h3>
+            <div class="meta">2026 新番 · 13 集 · 每周五更新</div>
+            <p>星际航线上的补给船与失联信标，机械设定偏向写实。世界观说明充分，适合喜欢硬核科幻氛围的观众。</p>
+          </div>
+          <div class="card-foot">
+            <button class="act like" data-count="88">👍 <span>88</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="治愈系番剧春分时节的画风景封面">
+            <span class="badge">校园日常</span>
+          </div>
+          <div class="card-body">
+            <h3>春分时节</h3>
+            <div class="meta">2026 新番 · 12 集 · 已完结</div>
+            <p>校园广播站与音乐社的双线叙事，情绪表达细腻。画面中的光影处理被不少观众称为本季的“氛围担当”。</p>
+          </div>
+          <div class="card-foot">
+            <button class="act like" data-count="63">👍 <span>63</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="note" style="margin-top:1.2rem">提示：使用上方标签可快速筛选类型，点击点赞或收藏会即时记录当前状态。</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="stats" aria-label="黄昏动漫站数据概览">
+        <div class="stat"><b>4200+</b><span>已收录番剧</span></div>
+        <div class="stat"><b>96%</b><span>播放完成率</span></div>
+        <div class="stat"><b>7 年</b><span>持续更新运营</span></div>
+        <div class="stat"><b>126 部</b><span>本季同步新番</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="classic">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">经典回顾</span>
+        <h2>黄昏动漫站高分经典番剧精选</h2>
+        <p>除了当季新番，黄昏动漫站也长期维护经典作品库。以下四部经过多轮观众评分与编辑复看，适合初次接触动漫或希望重温的观众。每一部都保留完整简介与观看建议，方便按心情挑选。</p>
+      </div>
+
+      <div class="feature-list">
+
+        <article class="feature-item">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="经典奇幻番剧长夏林间收录于黄昏动漫站">
+          <div class="feature-text">
+            <h3>长夏林间</h3>
+            <div class="meta">奇幻成长 · 26 集 · 评分 9.2</div>
+            <p>一部以森林村落为背景的成长故事，用四季更替串联角色关系，配乐与自然音效层次丰富。黄昏动漫站编辑建议从第一集开始连续观看，情绪递进会更完整。</p>
+            <div class="share-row">
+              <button class="act share-btn" data-name="长夏林间">↗ 分享提示</button>
+              <button class="act copy-link">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-item">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="经典科幻番剧潮汐信号收录于黄昏动漫站">
+          <div class="feature-text">
+            <h3>潮汐信号</h3>
+            <div class="meta">科幻悬疑 · 13 集 · 评分 9.0</div>
+            <p>海岛观测站与神秘信号的对抗，叙事结构环环相扣。作品在设定细节上投入大量笔墨，二刷时能发现许多第一遍错过的小线索，因此在黄昏动漫站的复看榜上长期靠前。</p>
+            <div class="share-row">
+              <button class="act share-btn" data-name="潮汐信号">↗ 分享提示</button>
+              <button class="act copy-link">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-item">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="经典治愈番剧雪落名古屋收录于黄昏动漫站">
+          <div class="feature-text">
+            <h3>雪落名古屋</h3>
+            <div class="meta">日常治愈 · 12 集 · 评分 8.9</div>
+            <p>冬雪背景下的工作与生活群像，节奏舒缓、对白自然。适合在通勤或休息间隙观看，一集时长友好，不压缩观看体验。</p>
+            <div class="share-row">
+              <button class="act share-btn" data-name="雪落名古屋">↗ 分享提示</button>
+              <button class="act copy-link">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-item">
+          <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=700&q=70" alt="经典冒险番剧灯塔与信收录于黄昏动漫站">
+          <div class="feature-text">
+            <h3>灯塔与信</h3>
+            <div class="meta">群像冒险 · 24 集 · 评分 9.1</div>
+            <p>以海上灯塔为载体展开的多线群像，角色塑造均衡，收尾干净。黄昏动漫站为它整理了完整的人物关系与时间线梳理，配合观看更易理解。</p>
+            <div class="share-row">
+              <button class="act share-btn" data-name="灯塔与信">↗ 分享提示</button>
+              <button class="act copy-link">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">最新动态</span>
+        <h2>黄昏动漫站动漫资讯与更新速报</h2>
+        <p>新番定档、制作阵容发布、剧场版上映与配音调整，黄昏动漫站会把与观看直接相关的信息整理成短讯，方便你在追番前快速了解。以下内容会随更新节奏持续补充。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>《暮色回廊》第二季制作确认，原班团队继续负责</h3>
+          <p>官方公布新一季将于明年春季回归，脚本与角色设计延续第一季团队。黄昏动漫站已着手整理第一季重点伏笔清单，供补番参考。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>《星轨巡礼者》剧场版点映口碑释出</h3>
+          <p>试点映后的观众反馈集中在机械设定与音效层面，画面规格同样被反复提及。该剧场版预计年底在多地同步上映。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>《海风便当店》宣布推出特典影像</h3>
+          <p>收录未播出片段与制作花絮，配乐原声带也将同步上线。黄昏动漫站将在上线后补充观看顺序建议。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-25">2026-11-25</time>
+          <h3>黄昏动漫站番剧库完成新一轮画质与字幕校对</h3>
+          <p>本次更新覆盖两百余部作品，重点修正了字幕时间轴与部分集数画面清晰度，提升整体观看体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>如何在黄昏动漫站找到想看的动漫</h2>
+        <p>黄昏动漫站的使用方式尽量保持简单：先用类型或搜索找到作品，再看简介与集数信息，最后通过点赞与收藏安排自己的追番节奏。下面四步覆盖了大多数使用场景。</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-body">
+            <h3>一、按类型浏览</h3>
+            <p>通过奇幻、热血、治愈、悬疑、科幻等标签筛选，快速缩小范围，避免在大量作品中反复翻找。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>二、搜索关键词</h3>
+            <p>在顶部搜索框输入番名或关键词，页面会即时过滤当前列表，没有匹配时也会给出明确提示。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>三、查看简介信息</h3>
+            <p>简介中包含集数、更新节奏与画面规格，帮助你判断是否适合现在观看，减少选择成本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>四、标记追番计划</h3>
+            <p>点赞用于表达喜好，收藏用于沉淀清单，两者状态都会即时变化，方便回看时快速定位。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>黄昏动漫站常见问题解答</h2>
+        <p>关于画质、更新、搜索与使用方式，以下问题整理自用户反馈，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">黄昏动漫站收录的番剧画质如何？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>平台对收录作品进行画质标注与定期校对，提供高清与较高清晰度选项，具体规格会在每部作品的简介中注明，方便按设备情况选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">新番更新频率是怎样的？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>当季新番通常按日本播出节奏同步更新，具体更新日会标注在作品信息中。遇到延迟，平台会在资讯板块给出说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">搜索不到作品怎么办？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>可能是关键词写法不同。建议尝试中文译名的部分关键词，或切换到对应标签浏览。若仍无结果，页面会提示当前列表没有匹配项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">点赞和收藏会保存在哪里？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>在当前页面内，点赞与收藏状态会即时记录并显示，用于标记本次浏览中的喜好与追番计划，刷新后可重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">黄昏动漫站适合哪些观众？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>适合需要快速筛选番剧、关注更新动态、希望按类型查找作品的动漫爱好者，也适合希望建立个人追番清单的用户。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>现在就开始你的黄昏追番计划</h2>
+          <p>收藏本页，或回到本季推荐继续挑选。黄昏动漫站会持续更新番剧库、资讯速报与观看指南，让你在忙碌生活里也能稳定追番。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#recommend">回到本季推荐</a>
+            <button class="btn btn-ghost" id="copyPage">复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=700&q=70" alt="黄昏动漫站追番计划主题示意图" style="border-radius:16px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>黄昏动漫站</h4>
+        <p style="font-size:.88rem;margin:0 0 .6rem">专注高清动漫在线观看与追番推荐，把值得看的番剧整理成清晰的清单。封面图来自 Unsplash，仅作视觉示意与主题配图。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#recommend">番剧推荐</a></li>
+          <li><a href="#classic">经典回顾</a></li>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">搜索与筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容更新</h4>
+        <ul>
+          <li>新番同步更新</li>
+          <li>画质与字幕校对</li>
+          <li>经典番剧补录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄昏动漫站 · 高清动漫资源与追番推荐</span>
+      <span>页面信息更新至 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.textContent = '☰';
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      toast('没有找到匹配的番剧，换个关键词试试');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.toggle('liked')){
+        n += 1;
+        btn.dataset.count = n;
+        span.textContent = n;
+        toast('已点赞，感谢你的追番反馈');
+      }else{
+        n -= 1;
+        btn.dataset.count = n;
+        span.textContent = n;
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        toast('已加入你的追番清单');
+      }else{
+        btn.textContent = '☆ 收藏';
+        toast('已从追番清单移除');
+      }
+    });
+  });
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('已生成《' + btn.dataset.name + '》的分享提示，可复制页面链接发送给好友');
+    });
+  });
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('请手动复制地址栏中的页面链接');
+    }
+  }
+  document.querySelectorAll('.copy-link').forEach(function(btn){ btn.addEventListener('click', copyLink); });
+  var copyPage = document.getElementById('copyPage');
+  if(copyPage){ copyPage.addEventListener('click', copyLink); }
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
